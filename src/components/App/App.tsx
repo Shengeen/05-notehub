@@ -47,7 +47,6 @@ export default function App() {
     mutationFn: deleteNote,
     onSuccess: async () => {
       await queryClient.invalidateQueries({ queryKey: ["notes"] });
-      toast.success("Note deleted");
     },
     onError: () => toast.error("Failed to delete note"),
   });
