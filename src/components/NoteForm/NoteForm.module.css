@@ -1,0 +1,12 @@
+.form { display: flex; flex-direction: column; gap: 20px; }
+.formGroup { display: flex; flex-direction: column; gap: 8px; }
+.formGroup label { font-size: 16px; font-weight: 600; }
+.input, .textarea, .select { width: 100%; padding: 10px 12px; border: 1px solid #ced4da; border-radius: 5px; background: #fff; color: #212529; outline: none; }
+.input:focus, .textarea:focus, .select:focus { border-color: #86b7fe; box-shadow: 0 0 0 3px rgb(13 110 253 / 18%); }
+.textarea { resize: vertical; min-height: 150px; }
+.error { color: #dc3545; font-size: 13px; }
+.actions { display: flex; justify-content: flex-end; gap: 10px; }
+.cancelButton, .submitButton { padding: 9px 16px; border-radius: 5px; }
+.cancelButton { border: 1px solid #ced4da; background: #fff; color: #212529; }
+.submitButton { border: 1px solid #0d6efd; background: #0d6efd; color: #fff; }
+.submitButton:disabled { cursor: not-allowed; opacity: .55; }
