@@ -1,0 +1,6 @@
+.app { max-width: 1600px; margin: 0 auto; padding: 16px 3.2%; }
+.toolbar { display: grid; grid-template-columns: minmax(220px, 1fr) auto minmax(220px, 1fr); align-items: center; gap: 16px; padding-bottom: 18px; border-bottom: 1px solid #dee2e6; margin-bottom: 18px; }
+.createButton { justify-self: end; padding: 8px 16px; border: 0; border-radius: 5px; background: #0d6efd; color: #fff; font-size: 16px; }
+.createButton:hover { background: #0b5ed7; }
+.status { text-align: center; padding: 32px 12px; color: #6c757d; }
+@media (max-width: 760px) { .toolbar { grid-template-columns: 1fr auto; } .toolbar :global(ul) { grid-column: 1 / -1; grid-row: 2; } }
