@@ -1,0 +1,3 @@
+.input { width: 100%; max-width: 290px; height: 40px; padding: 8px 12px; border: 1px solid #ced4da; border-radius: 5px; background: #fff; color: #212529; outline: none; }
+.input:focus { border-color: #86b7fe; box-shadow: 0 0 0 3px rgb(13 110 253 / 18%); }
+.input::placeholder { color: #6c757d; }
